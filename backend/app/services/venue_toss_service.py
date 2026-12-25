@@ -96,7 +96,7 @@ class VenueTossService:
         # Innings totals from regular_innings_deliveries.csv (excludes Super Overs)
         r = data_service.regular_deliveries
         inn = (
-            r.groupby(["match_id", "innings"], as_index=False)
+            r.groupby(["match_id", "innings"], as_index=False, observed=True)
             .agg(
                 total_runs=("total_runs", "sum"),
                 batting_team=("batting_team", "first"),

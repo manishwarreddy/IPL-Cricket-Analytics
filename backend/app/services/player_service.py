@@ -48,8 +48,8 @@ class PlayerAnalyticsService:
         all_names = sorted(mp_players["person_name"].dropna().unique().tolist())
 
         r = data_service.regular_deliveries
-        bf_map = r.groupby("striker")["is_ball_faced"].sum().to_dict()
-        lb_map = r.groupby("bowler")["is_legal_ball"].sum().to_dict()
+        bf_map = r.groupby("striker", observed=True)["is_ball_faced"].sum().to_dict()
+        lb_map = r.groupby("bowler", observed=True)["is_legal_ball"].sum().to_dict()
 
         roles: dict[str, str] = {}
         for name in all_names:
@@ -126,10 +126,10 @@ class PlayerAnalyticsService:
         r_bat = r[r["batting_team"] == team] if team else r
         r_bowl = r[r["bowling_team"] == team] if team else r
 
-        runs_map = r_bat.groupby("striker")["runs_off_bat"].sum().to_dict() if len(r_bat) > 0 else {}
+        runs_map = r_bat.groupby("striker", observed=True)["runs_off_bat"].sum().to_dict() if len(r_bat) > 0 else {}
         wkts_map = (
             r_bowl[r_bowl["wicket_type"].isin(BOWLER_WICKET_TYPES)]
-            .groupby("bowler")["wicket_type"]
+            .groupby("bowler", observed=True)["wicket_type"]
             .count()
             .to_dict()
             if len(r_bowl) > 0
@@ -225,7 +225,7 @@ class PlayerAnalyticsService:
         striker_rows = in_innings[in_innings["striker"] == player]
         if len(striker_rows) > 0:
             bat_agg = (
-                striker_rows.groupby(["match_id", "innings"])
+                striker_rows.groupby(["match_id", "innings"], observed=True)
                 .agg(
                     runs=("runs_off_bat", "sum"),
                     balls_faced=("is_ball_faced", "sum"),
@@ -283,7 +283,7 @@ class PlayerAnalyticsService:
         ).astype(int)
 
         agg = (
-            bw.groupby(["match_id", "innings", "season"])
+            bw.groupby(["match_id", "innings", "season"], observed=True)
             .agg(
                 legal_balls=("is_legal_ball", "sum"),
                 runs_conceded=("bowler_runs_conceded", "sum"),
@@ -730,7 +730,7 @@ class PlayerAnalyticsService:
             all_inn_players = pd.concat([s_pairs, ns_pairs, d_pairs], ignore_index=True).drop_duplicates()
 
             striker_inn = (
-                r_bat.groupby(["match_id", "innings", "striker"])
+                r_bat.groupby(["match_id", "innings", "striker"], observed=True)
                 .agg(
                     runs=("runs_off_bat", "sum"),
                     balls=("is_ball_faced", "sum"),
@@ -754,7 +754,7 @@ class PlayerAnalyticsService:
             inn_full["dismissed"] = inn_full["dismissed"].fillna(0).astype(int)
             inn_full["thirty_plus"] = (inn_full["runs"] >= 30).astype(int)
 
-            bat_career = inn_full.groupby("player").agg(
+            bat_career = inn_full.groupby("player", observed=True).agg(
                 innings=("runs", "count"),
                 dismissals=("dismissed", "sum"),
                 runs=("runs", "sum"),
@@ -860,7 +860,7 @@ class PlayerAnalyticsService:
             bw_df["is_bowler_wkt"] = bw_df["wicket_type"].isin(BOWLER_WICKET_TYPES).astype(int)
 
             bw_inn = (
-                bw_df.groupby(["match_id", "innings", "bowler"])
+                bw_df.groupby(["match_id", "innings", "bowler"], observed=True)
                 .agg(
                     legal_balls=("is_legal_ball", "sum"),
                     runs_conceded=("bowler_runs_conceded", "sum"),
@@ -871,7 +871,7 @@ class PlayerAnalyticsService:
             bw_inn["four_w"] = (bw_inn["wickets"] == 4).astype(int)
             bw_inn["five_w"] = (bw_inn["wickets"] >= 5).astype(int)
 
-            bw_career = bw_inn.groupby("bowler").agg(
+            bw_career = bw_inn.groupby("bowler", observed=True).agg(
                 innings=("wickets", "count"),
                 legal_balls=("legal_balls", "sum"),
                 runs_conceded=("runs_conceded", "sum"),
@@ -990,7 +990,7 @@ class PlayerAnalyticsService:
         season_top_performers: list[SeasonTopPerformerItem] = []
         if len(r) > 0:
             sb_df = (
-                r_bat.groupby(["season", "striker"])
+                r_bat.groupby(["season", "striker"], observed=True)
                 .agg(runs=("runs_off_bat", "sum"), bf=("is_ball_faced", "sum"))
                 .reset_index()
             ) if len(r_bat) > 0 else pd.DataFrame(columns=["season", "striker", "runs", "bf"])
@@ -999,7 +999,7 @@ class PlayerAnalyticsService:
             if len(r_bowl_w) > 0:
                 r_bowl_w["is_bw_wkt"] = r_bowl_w["wicket_type"].isin(BOWLER_WICKET_TYPES).astype(int)
                 sw_df = (
-                    r_bowl_w.groupby(["season", "bowler"])
+                    r_bowl_w.groupby(["season", "bowler"], observed=True)
                     .agg(
                         wkts=("is_bw_wkt", "sum"),
                         rc=("bowler_runs_conceded", "sum"),

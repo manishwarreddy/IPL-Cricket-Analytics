@@ -39,26 +39,126 @@ function resolveApiBase(): string {
 
 const API_BASE = resolveApiBase()
 
+const DEFAULT_GET_TIMEOUT_MS = 30_000
+const DEFAULT_POST_TIMEOUT_MS = 45_000
+const MAX_GET_RETRIES = 2
+const RETRY_DELAYS_MS = [1200, 2500]
+const RETRYABLE_STATUSES = new Set([502, 503, 504])
+
 function apiUrl(path: string): string {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`
   return `${API_BASE}${normalizedPath}`
 }
 
-async function requestJson<T>(url: string, signal?: AbortSignal): Promise<T> {
-  const response = await fetch(apiUrl(url), { signal })
-  if (!response.ok) {
-    let detail = `HTTP ${response.status}`
-    try {
-      const body = await response.json()
-      if (body?.detail) {
-        detail = String(body.detail)
-      }
-    } catch {
-      // Ignore non-JSON error body
+function createTimeoutController(
+  timeoutMs: number,
+  externalSignal?: AbortSignal,
+): { controller: AbortController; timedOut: () => boolean; cleanup: () => void } {
+  const controller = new AbortController()
+  let didTimeout = false
+
+  const onExternalAbort = () => controller.abort()
+  if (externalSignal) {
+    if (externalSignal.aborted) {
+      controller.abort()
+    } else {
+      externalSignal.addEventListener('abort', onExternalAbort, { once: true })
     }
-    throw new Error(detail)
   }
-  return (await response.json()) as T
+
+  const timer = window.setTimeout(() => {
+    didTimeout = true
+    controller.abort()
+  }, timeoutMs)
+
+  return {
+    controller,
+    timedOut: () => didTimeout,
+    cleanup: () => {
+      window.clearTimeout(timer)
+      if (externalSignal) {
+        externalSignal.removeEventListener('abort', onExternalAbort)
+      }
+    },
+  }
+}
+
+function sleep(ms: number, signal?: AbortSignal): Promise<void> {
+  return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(new DOMException('Aborted', 'AbortError'))
+      return
+    }
+    const timer = window.setTimeout(() => {
+      if (signal) signal.removeEventListener('abort', onAbort)
+      resolve()
+    }, ms)
+    const onAbort = () => {
+      window.clearTimeout(timer)
+      reject(new DOMException('Aborted', 'AbortError'))
+    }
+    if (signal) {
+      signal.addEventListener('abort', onAbort, { once: true })
+    }
+  })
+}
+
+async function requestJson<T>(url: string, signal?: AbortSignal): Promise<T> {
+  let lastError: unknown
+
+  for (let attempt = 0; attempt <= MAX_GET_RETRIES; attempt += 1) {
+    const { controller, timedOut, cleanup } = createTimeoutController(
+      DEFAULT_GET_TIMEOUT_MS,
+      signal,
+    )
+
+    try {
+      const response = await fetch(apiUrl(url), { signal: controller.signal })
+      if (!response.ok) {
+        let detail = `HTTP ${response.status}`
+        try {
+          const body = await response.json()
+          if (body?.detail) {
+            detail = String(body.detail)
+          }
+        } catch {
+          // Ignore non-JSON error body
+        }
+
+        const retryable = RETRYABLE_STATUSES.has(response.status)
+        if (retryable && attempt < MAX_GET_RETRIES) {
+          cleanup()
+          await sleep(RETRY_DELAYS_MS[attempt] ?? 2500, signal)
+          continue
+        }
+        throw new Error(detail)
+      }
+      return (await response.json()) as T
+    } catch (err) {
+      // Propagate caller-initiated aborts immediately without retrying
+      if (signal?.aborted) {
+        throw err
+      }
+
+      const isTransient = timedOut() || err instanceof TypeError
+      lastError = timedOut()
+        ? new Error('Request timed out while contacting the analytics API.')
+        : err
+
+      if (isTransient && attempt < MAX_GET_RETRIES) {
+        cleanup()
+        await sleep(RETRY_DELAYS_MS[attempt] ?? 2500, signal)
+        continue
+      }
+      throw lastError
+    } finally {
+      cleanup()
+    }
+  }
+
+  throw lastError instanceof Error
+    ? lastError
+    : new Error('Unable to reach the analytics API.')
 }
 
 export function fetchHealth(signal?: AbortSignal): Promise<HealthStatus> {
@@ -242,26 +342,39 @@ export function fetchPredictionMeta(signal?: AbortSignal): Promise<PredictionMet
 export async function postMatchPrediction(
   payload: PredictionRequest,
 ): Promise<PredictionResponse> {
-  const response = await fetch(apiUrl('/api/predictions/predict'), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  })
-  if (!response.ok) {
-    let detail = `HTTP ${response.status}`
-    try {
-      const body = await response.json()
-      if (body?.detail) {
-        detail = Array.isArray(body.detail)
-          ? body.detail.map((d: { msg?: string }) => d.msg ?? JSON.stringify(d)).join('; ')
-          : String(body.detail)
+  const { controller, timedOut, cleanup } = createTimeoutController(
+    DEFAULT_POST_TIMEOUT_MS,
+  )
+  try {
+    const response = await fetch(apiUrl('/api/predictions/predict'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: controller.signal,
+    })
+    if (!response.ok) {
+      let detail = `HTTP ${response.status}`
+      try {
+        const body = await response.json()
+        if (body?.detail) {
+          detail = Array.isArray(body.detail)
+            ? body.detail.map((d: { msg?: string }) => d.msg ?? JSON.stringify(d)).join('; ')
+            : String(body.detail)
+        }
+      } catch {
+        // Ignore non-JSON body
       }
-    } catch {
-      // Ignore non-JSON body
+      throw new Error(detail)
     }
-    throw new Error(detail)
+    return (await response.json()) as PredictionResponse
+  } catch (err) {
+    if (timedOut()) {
+      throw new Error('Prediction request timed out. Please try again.')
+    }
+    throw err
+  } finally {
+    cleanup()
   }
-  return (await response.json()) as PredictionResponse
 }
 
 export function fetchModelPerformance(

@@ -1,7 +1,60 @@
+import gc
 from functools import lru_cache
 import pandas as pd
 
 from app.core.config import DATA_DIR, REQUIRED_DATA_FILES, validate_required_files
+
+REGULAR_DELIVERIES_COLS = [
+    "match_id",
+    "season",
+    "start_date",
+    "venue",
+    "innings",
+    "ball",
+    "batting_team",
+    "bowling_team",
+    "striker",
+    "non_striker",
+    "bowler",
+    "runs_off_bat",
+    "extras",
+    "wicket_type",
+    "player_dismissed",
+    "over_no",
+    "total_runs",
+    "is_legal_ball",
+    "is_ball_faced",
+    "is_four",
+    "is_six",
+    "bowler_runs_conceded",
+]
+
+REGULAR_CATEGORY_COLS = [
+    "season",
+    "start_date",
+    "venue",
+    "batting_team",
+    "bowling_team",
+    "striker",
+    "non_striker",
+    "bowler",
+    "wicket_type",
+    "player_dismissed",
+]
+
+REGULAR_INT_COLS = [
+    "match_id",
+    "innings",
+    "over_no",
+    "runs_off_bat",
+    "extras",
+    "total_runs",
+    "is_legal_ball",
+    "is_ball_faced",
+    "is_four",
+    "is_six",
+    "bowler_runs_conceded",
+]
 from app.schemas.overview import (
     AvgFirstInningsItem,
     FilterOptions,
@@ -48,8 +101,17 @@ class IPLDataService:
         matches["season"] = matches["season"].astype(str)
         matches["start_date_dt"] = pd.to_datetime(matches["start_date"], errors="coerce")
 
-        regular = pd.read_csv(DATA_DIR / "regular_innings_deliveries.csv", low_memory=False)
+        regular = pd.read_csv(
+            DATA_DIR / "regular_innings_deliveries.csv",
+            usecols=REGULAR_DELIVERIES_COLS,
+            low_memory=False,
+        )
         regular["season"] = regular["season"].astype(str)
+        for col in REGULAR_INT_COLS:
+            regular[col] = pd.to_numeric(regular[col], downcast="integer")
+        regular["ball"] = pd.to_numeric(regular["ball"], downcast="float")
+        for col in REGULAR_CATEGORY_COLS:
+            regular[col] = regular[col].astype("category")
 
         super_over = pd.read_csv(DATA_DIR / "super_over_deliveries.csv", low_memory=False)
         super_over["season"] = super_over["season"].astype(str)
@@ -82,6 +144,7 @@ class IPLDataService:
         self.player_register = player_register
         self.match_players = match_players
         self.loaded = True
+        gc.collect()
 
     def _ensure_loaded(self) -> None:
         if not self.loaded:
@@ -186,11 +249,11 @@ class IPLDataService:
         first_innings = r_team[r_team["innings"] == 1]
         if len(first_innings) > 0:
             match_first_innings = (
-                first_innings.groupby(["season", "match_id"])["total_runs"]
+                first_innings.groupby(["season", "match_id"], observed=True)["total_runs"]
                 .sum()
                 .reset_index()
             )
-            season_avg = match_first_innings.groupby("season").agg(
+            season_avg = match_first_innings.groupby("season", observed=True).agg(
                 avg_score=("total_runs", "mean"),
                 innings_count=("match_id", "count"),
             )
@@ -209,7 +272,7 @@ class IPLDataService:
         # 3. Top 10 teams by total runs (regular innings)
         if len(r_team) > 0:
             team_runs_df = (
-                r_team.groupby("batting_team")
+                r_team.groupby("batting_team", observed=True)
                 .agg(
                     total_runs=("total_runs", "sum"),
                     runs_off_bat=("runs_off_bat", "sum"),
@@ -235,7 +298,7 @@ class IPLDataService:
         # 4. Top 10 players by total runs (runs_off_bat in regular innings)
         if len(r_team) > 0:
             player_df = (
-                r_team.groupby("striker")
+                r_team.groupby("striker", observed=True)
                 .agg(
                     runs=("runs_off_bat", "sum"),
                     balls_faced=("is_ball_faced", "sum"),
@@ -361,7 +424,7 @@ class IPLDataService:
         # 2. Highest-scoring season (by total regular-innings runs, also showing avg 1st innings)
         highest_scoring_season = None
         if len(r_team) > 0:
-            season_runs = r_team.groupby("season").agg(
+            season_runs = r_team.groupby("season", observed=True).agg(
                 total_runs=("total_runs", "sum"),
                 matches=("match_id", "nunique"),
             )
