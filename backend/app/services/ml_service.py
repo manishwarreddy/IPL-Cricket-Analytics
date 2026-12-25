@@ -3,7 +3,12 @@ from typing import Any
 
 import joblib
 
-from app.core.config import METADATA_PATH, MODEL_PATH
+from app.core.config import (
+    METADATA_PATH,
+    MODEL_PATH,
+    REQUIRED_ML_ARTIFACTS,
+    validate_required_files,
+)
 from app.schemas.model import ModelMetadata
 
 
@@ -17,6 +22,7 @@ class MLModelService:
 
     def load(self) -> None:
         try:
+            validate_required_files(REQUIRED_ML_ARTIFACTS, "ML artifact")
             with open(METADATA_PATH, "r", encoding="utf-8") as f:
                 raw_metadata = json.load(f)
             self.metadata = ModelMetadata(**raw_metadata)

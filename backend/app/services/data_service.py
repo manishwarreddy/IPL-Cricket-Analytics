@@ -1,7 +1,7 @@
 from functools import lru_cache
 import pandas as pd
 
-from app.core.config import DATA_DIR
+from app.core.config import DATA_DIR, REQUIRED_DATA_FILES, validate_required_files
 from app.schemas.overview import (
     AvgFirstInningsItem,
     FilterOptions,
@@ -43,6 +43,7 @@ class IPLDataService:
         self.loaded: bool = False
 
     def load(self) -> None:
+        validate_required_files(REQUIRED_DATA_FILES, "dataset")
         matches = pd.read_csv(DATA_DIR / "ipl_matches.csv", low_memory=False)
         matches["season"] = matches["season"].astype(str)
         matches["start_date_dt"] = pd.to_datetime(matches["start_date"], errors="coerce")
