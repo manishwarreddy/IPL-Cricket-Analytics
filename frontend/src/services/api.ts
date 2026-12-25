@@ -21,10 +21,27 @@ import type {
   VenuesMetaResponse,
 } from '../types/venuesToss'
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, '')
+const DEFAULT_PROD_API_BASE = 'https://ipl-cricket-analytics.onrender.com'
+
+function resolveApiBase(): string {
+  const raw = String(import.meta.env.VITE_API_BASE_URL ?? '')
+    .trim()
+    .replace(/\/+$/, '')
+    .replace(/\/api$/i, '')
+
+  if (raw) {
+    return raw
+  }
+
+  // Keep empty in local dev so Vite's /api proxy forwards to http://127.0.0.1:8000
+  return import.meta.env.DEV ? '' : DEFAULT_PROD_API_BASE
+}
+
+const API_BASE = resolveApiBase()
 
 function apiUrl(path: string): string {
-  return `${API_BASE}${path}`
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`
+  return `${API_BASE}${normalizedPath}`
 }
 
 async function requestJson<T>(url: string, signal?: AbortSignal): Promise<T> {
