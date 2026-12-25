@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Original Logistic Regression,45.08,42.18,55.86,48.06
+Original Random Forest,43.44,38.46,40.54,39.47
+Improved Logistic Regression,45.9,41.73,47.75,44.54
+Improved Random Forest,47.54,43.41,50.45,46.67
+Gradient Boosting,50.0,46.26,61.26,52.71

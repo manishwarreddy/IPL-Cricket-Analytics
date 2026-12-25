@@ -1,0 +1,176 @@
+match_id,season,start_date,venue,innings,ball,batting_team,bowling_team,striker,non_striker,bowler,runs_off_bat,extras,wides,noballs,byes,legbyes,penalty,wicket_type,player_dismissed,other_wicket_type,other_player_dismissed,match_type,over_no,delivery_in_over,actual_delivery,non_boundary,fielder_1,fielder_2,fielder_3,gender,team_type,total_runs
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,3,0.1,Mumbai Indians,Gujarat Lions,JC Buttler,KA Pollard,JP Faulkner,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,3,0.2,Mumbai Indians,Gujarat Lions,KA Pollard,JC Buttler,JP Faulkner,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,4
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,3,0.3,Mumbai Indians,Gujarat Lions,KA Pollard,JC Buttler,JP Faulkner,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,6
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,3,0.4,Mumbai Indians,Gujarat Lions,KA Pollard,JC Buttler,JP Faulkner,0,0,0.0,0.0,0.0,0.0,0.0,caught,KA Pollard,,,IPL,0,4,0.4,,AJ Finch,,,male,club,0
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,3,0.5,Mumbai Indians,Gujarat Lions,JC Buttler,RG Sharma,JP Faulkner,0,0,0.0,0.0,0.0,0.0,0.0,caught,JC Buttler,,,IPL,0,5,0.5,,Ishan Kishan,,,male,club,0
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.1,Gujarat Lions,Mumbai Indians,AJ Finch,BB McCullum,JJ Bumrah,0,1,0.0,1.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.2,Gujarat Lions,Mumbai Indians,AJ Finch,BB McCullum,JJ Bumrah,0,1,0.0,0.0,0.0,1.0,0.0,,,,,IPL,0,2,0.1,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.3,Gujarat Lions,Mumbai Indians,BB McCullum,AJ Finch,JJ Bumrah,0,1,1.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.2,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.4,Gujarat Lions,Mumbai Indians,BB McCullum,AJ Finch,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.2,,,,,male,club,0
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.5,Gujarat Lions,Mumbai Indians,BB McCullum,AJ Finch,JJ Bumrah,0,1,0.0,0.0,1.0,0.0,0.0,,,,,IPL,0,5,0.3,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.6,Gujarat Lions,Mumbai Indians,AJ Finch,BB McCullum,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.4,,,,,male,club,0
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.7,Gujarat Lions,Mumbai Indians,AJ Finch,BB McCullum,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,7,0.5,,,,,male,club,1
+1082625,2017,2017-04-29,Saurashtra Cricket Association Stadium,4,0.8,Gujarat Lions,Mumbai Indians,BB McCullum,AJ Finch,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,8,0.6,,,,,male,club,1
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.1,Delhi Capitals,Kolkata Knight Riders,RR Pant,SS Iyer,M Prasidh Krishna,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.2,Delhi Capitals,Kolkata Knight Riders,SS Iyer,RR Pant,M Prasidh Krishna,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,4
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.3,Delhi Capitals,Kolkata Knight Riders,SS Iyer,RR Pant,M Prasidh Krishna,0,0,0.0,0.0,0.0,0.0,0.0,caught,SS Iyer,,,IPL,0,3,0.3,,PP Chawla,,,male,club,0
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.4,Delhi Capitals,Kolkata Knight Riders,RR Pant,PP Shaw,M Prasidh Krishna,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,2
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.5,Delhi Capitals,Kolkata Knight Riders,RR Pant,PP Shaw,M Prasidh Krishna,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,2
+1175365,2019,2019-03-30,Arun Jaitley Stadium,3,0.6,Delhi Capitals,Kolkata Knight Riders,RR Pant,PP Shaw,M Prasidh Krishna,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.1,Kolkata Knight Riders,Delhi Capitals,AD Russell,KD Karthik,K Rabada,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,4
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.2,Kolkata Knight Riders,Delhi Capitals,AD Russell,KD Karthik,K Rabada,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,0
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.3,Kolkata Knight Riders,Delhi Capitals,AD Russell,KD Karthik,K Rabada,0,0,0.0,0.0,0.0,0.0,0.0,bowled,AD Russell,,,IPL,0,3,0.3,,,,,male,club,0
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.4,Kolkata Knight Riders,Delhi Capitals,RV Uthappa,KD Karthik,K Rabada,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,1
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.5,Kolkata Knight Riders,Delhi Capitals,KD Karthik,RV Uthappa,K Rabada,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+1175365,2019,2019-03-30,Arun Jaitley Stadium,4,0.6,Kolkata Knight Riders,Delhi Capitals,RV Uthappa,KD Karthik,K Rabada,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+1178426,2019,2019-05-02,Wankhede Stadium,3,0.1,Sunrisers Hyderabad,Mumbai Indians,MK Pandey,Mohammad Nabi,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,run out,MK Pandey,,,IPL,0,1,0.1,,,,,male,club,1
+1178426,2019,2019-05-02,Wankhede Stadium,3,0.2,Sunrisers Hyderabad,Mumbai Indians,MJ Guptill,Mohammad Nabi,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1178426,2019,2019-05-02,Wankhede Stadium,3,0.3,Sunrisers Hyderabad,Mumbai Indians,Mohammad Nabi,MJ Guptill,JJ Bumrah,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,6
+1178426,2019,2019-05-02,Wankhede Stadium,3,0.4,Sunrisers Hyderabad,Mumbai Indians,Mohammad Nabi,MJ Guptill,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,bowled,Mohammad Nabi,,,IPL,0,4,0.4,,,,,male,club,0
+1178426,2019,2019-05-02,Wankhede Stadium,4,0.1,Mumbai Indians,Sunrisers Hyderabad,HH Pandya,KA Pollard,Rashid Khan,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,6
+1178426,2019,2019-05-02,Wankhede Stadium,4,0.2,Mumbai Indians,Sunrisers Hyderabad,HH Pandya,KA Pollard,Rashid Khan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1178426,2019,2019-05-02,Wankhede Stadium,4,0.3,Mumbai Indians,Sunrisers Hyderabad,KA Pollard,HH Pandya,Rashid Khan,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,2
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,3,0.1,Punjab Kings,Delhi Capitals,KL Rahul,N Pooran,K Rabada,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,2
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,3,0.2,Punjab Kings,Delhi Capitals,KL Rahul,N Pooran,K Rabada,0,0,0.0,0.0,0.0,0.0,0.0,caught,KL Rahul,,,IPL,0,2,0.2,,AR Patel,,,male,club,0
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,3,0.3,Punjab Kings,Delhi Capitals,N Pooran,GJ Maxwell,K Rabada,0,0,0.0,0.0,0.0,0.0,0.0,bowled,N Pooran,,,IPL,0,3,0.3,,,,,male,club,0
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,4,0.1,Delhi Capitals,Punjab Kings,RR Pant,SS Iyer,Mohammed Shami,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,0
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,4,0.2,Delhi Capitals,Punjab Kings,RR Pant,SS Iyer,Mohammed Shami,0,1,1.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216493,2020/21,2020-09-20,Dubai International Cricket Stadium,4,0.3,Delhi Capitals,Punjab Kings,RR Pant,SS Iyer,Mohammed Shami,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.2,,,,,male,club,2
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,3,0.1,Sunrisers Hyderabad,Kolkata Knight Riders,DA Warner,JM Bairstow,LH Ferguson,0,0,0.0,0.0,0.0,0.0,0.0,bowled,DA Warner,,,IPL,0,1,0.1,,,,,male,club,0
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,3,0.2,Sunrisers Hyderabad,Kolkata Knight Riders,Abdul Samad,JM Bairstow,LH Ferguson,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,2
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,3,0.3,Sunrisers Hyderabad,Kolkata Knight Riders,Abdul Samad,JM Bairstow,LH Ferguson,0,0,0.0,0.0,0.0,0.0,0.0,bowled,Abdul Samad,,,IPL,0,3,0.3,,,,,male,club,0
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,4,0.1,Kolkata Knight Riders,Sunrisers Hyderabad,EJG Morgan,KD Karthik,Rashid Khan,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,0
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,4,0.2,Kolkata Knight Riders,Sunrisers Hyderabad,EJG Morgan,KD Karthik,Rashid Khan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,4,0.3,Kolkata Knight Riders,Sunrisers Hyderabad,KD Karthik,EJG Morgan,Rashid Khan,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,0
+1216512,2020/21,2020-10-18,Sheikh Zayed Stadium,4,0.4,Kolkata Knight Riders,Sunrisers Hyderabad,KD Karthik,EJG Morgan,Rashid Khan,0,2,0.0,0.0,0.0,2.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,2
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.1,Punjab Kings,Mumbai Indians,KL Rahul,N Pooran,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.2,Punjab Kings,Mumbai Indians,N Pooran,KL Rahul,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,caught,N Pooran,,,IPL,0,2,0.2,,AS Roy,,,male,club,0
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.3,Punjab Kings,Mumbai Indians,KL Rahul,DJ Hooda,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.4,Punjab Kings,Mumbai Indians,DJ Hooda,KL Rahul,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.5,Punjab Kings,Mumbai Indians,KL Rahul,DJ Hooda,JJ Bumrah,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,2
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,3,0.6,Punjab Kings,Mumbai Indians,KL Rahul,DJ Hooda,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,lbw,KL Rahul,,,IPL,0,6,0.6,,,,,male,club,0
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.1,Mumbai Indians,Punjab Kings,Q de Kock,RG Sharma,Mohammed Shami,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.2,Mumbai Indians,Punjab Kings,RG Sharma,Q de Kock,Mohammed Shami,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.3,Mumbai Indians,Punjab Kings,Q de Kock,RG Sharma,Mohammed Shami,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.4,Mumbai Indians,Punjab Kings,RG Sharma,Q de Kock,Mohammed Shami,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,0
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.5,Mumbai Indians,Punjab Kings,RG Sharma,Q de Kock,Mohammed Shami,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,4,0.6,Mumbai Indians,Punjab Kings,Q de Kock,RG Sharma,Mohammed Shami,1,0,0.0,0.0,0.0,0.0,0.0,run out,Q de Kock,,,IPL,0,6,0.6,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.1,Mumbai Indians,Punjab Kings,KA Pollard,HH Pandya,CJ Jordan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.2,Mumbai Indians,Punjab Kings,HH Pandya,KA Pollard,CJ Jordan,0,1,1.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.3,Mumbai Indians,Punjab Kings,HH Pandya,KA Pollard,CJ Jordan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.2,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.4,Mumbai Indians,Punjab Kings,KA Pollard,HH Pandya,CJ Jordan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.3,,,,,male,club,4
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.5,Mumbai Indians,Punjab Kings,KA Pollard,HH Pandya,CJ Jordan,0,1,1.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.4,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.6,Mumbai Indians,Punjab Kings,KA Pollard,HH Pandya,CJ Jordan,1,0,0.0,0.0,0.0,0.0,0.0,run out,HH Pandya,,,IPL,0,6,0.4,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.7,Mumbai Indians,Punjab Kings,KA Pollard,SA Yadav,CJ Jordan,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,7,0.5,,,,,male,club,0
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,5,0.8,Mumbai Indians,Punjab Kings,KA Pollard,SA Yadav,CJ Jordan,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,8,0.6,,,,,male,club,2
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,6,0.1,Punjab Kings,Mumbai Indians,CH Gayle,MA Agarwal,TA Boult,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,6
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,6,0.2,Punjab Kings,Mumbai Indians,CH Gayle,MA Agarwal,TA Boult,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,6,0.3,Punjab Kings,Mumbai Indians,MA Agarwal,CH Gayle,TA Boult,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,4
+1216517,2020/21,2020-10-18,Dubai International Cricket Stadium,6,0.4,Punjab Kings,Mumbai Indians,MA Agarwal,CH Gayle,TA Boult,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.1,Mumbai Indians,Royal Challengers Bengaluru,KA Pollard,HH Pandya,NA Saini,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.2,Mumbai Indians,Royal Challengers Bengaluru,HH Pandya,KA Pollard,NA Saini,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.3,Mumbai Indians,Royal Challengers Bengaluru,KA Pollard,HH Pandya,NA Saini,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,0
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.4,Mumbai Indians,Royal Challengers Bengaluru,KA Pollard,HH Pandya,NA Saini,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.5,Mumbai Indians,Royal Challengers Bengaluru,KA Pollard,HH Pandya,NA Saini,0,0,0.0,0.0,0.0,0.0,0.0,caught,KA Pollard,,,IPL,0,5,0.5,,Gurkeerat Singh,,,male,club,0
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,3,0.6,Mumbai Indians,Royal Challengers Bengaluru,HH Pandya,RG Sharma,NA Saini,0,1,0.0,0.0,1.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.1,Royal Challengers Bengaluru,Mumbai Indians,AB de Villiers,V Kohli,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.2,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,AB de Villiers,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.3,Royal Challengers Bengaluru,Mumbai Indians,AB de Villiers,V Kohli,JJ Bumrah,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,0
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.4,Royal Challengers Bengaluru,Mumbai Indians,AB de Villiers,V Kohli,JJ Bumrah,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.5,Royal Challengers Bengaluru,Mumbai Indians,AB de Villiers,V Kohli,JJ Bumrah,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+1216547,2020/21,2020-09-28,Dubai International Cricket Stadium,4,0.6,Royal Challengers Bengaluru,Mumbai Indians,V Kohli,AB de Villiers,JJ Bumrah,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,4
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.1,Sunrisers Hyderabad,Delhi Capitals,DA Warner,KS Williamson,AR Patel,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,0
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.2,Sunrisers Hyderabad,Delhi Capitals,DA Warner,KS Williamson,AR Patel,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.3,Sunrisers Hyderabad,Delhi Capitals,KS Williamson,DA Warner,AR Patel,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,4
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.4,Sunrisers Hyderabad,Delhi Capitals,KS Williamson,DA Warner,AR Patel,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,0
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.5,Sunrisers Hyderabad,Delhi Capitals,KS Williamson,DA Warner,AR Patel,0,1,0.0,0.0,0.0,1.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",3,0.6,Sunrisers Hyderabad,Delhi Capitals,DA Warner,KS Williamson,AR Patel,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.1,Delhi Capitals,Sunrisers Hyderabad,RR Pant,S Dhawan,Rashid Khan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.2,Delhi Capitals,Sunrisers Hyderabad,S Dhawan,RR Pant,Rashid Khan,0,1,0.0,0.0,0.0,1.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.3,Delhi Capitals,Sunrisers Hyderabad,RR Pant,S Dhawan,Rashid Khan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,4
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.4,Delhi Capitals,Sunrisers Hyderabad,RR Pant,S Dhawan,Rashid Khan,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,0
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.5,Delhi Capitals,Sunrisers Hyderabad,RR Pant,S Dhawan,Rashid Khan,0,1,0.0,0.0,0.0,1.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+1254077,2021,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",4,0.6,Delhi Capitals,Sunrisers Hyderabad,S Dhawan,RR Pant,Rashid Khan,0,1,0.0,0.0,0.0,1.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.1,Rajasthan Royals,Delhi Capitals,SO Hetmyer,R Parag,MA Starc,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,0
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.2,Rajasthan Royals,Delhi Capitals,SO Hetmyer,R Parag,MA Starc,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,4
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.3,Rajasthan Royals,Delhi Capitals,SO Hetmyer,R Parag,MA Starc,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.4,Rajasthan Royals,Delhi Capitals,R Parag,SO Hetmyer,MA Starc,4,1,0.0,1.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,5
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.5,Rajasthan Royals,Delhi Capitals,R Parag,SO Hetmyer,MA Starc,0,0,0.0,0.0,0.0,0.0,0.0,run out,R Parag,,,IPL,0,5,0.4,,KL Rahul,,,male,club,0
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",3,0.6,Rajasthan Royals,Delhi Capitals,SO Hetmyer,YBK Jaiswal,MA Starc,1,0,0.0,0.0,0.0,0.0,0.0,run out,YBK Jaiswal,,,IPL,0,6,0.5,,J Fraser-McGurk,,,male,club,1
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",4,0.1,Delhi Capitals,Rajasthan Royals,KL Rahul,T Stubbs,Sandeep Sharma,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,2
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",4,0.2,Delhi Capitals,Rajasthan Royals,KL Rahul,T Stubbs,Sandeep Sharma,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,4
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",4,0.3,Delhi Capitals,Rajasthan Royals,KL Rahul,T Stubbs,Sandeep Sharma,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+1473469,2025,2025-04-16,"Arun Jaitley Stadium, Delhi",4,0.4,Delhi Capitals,Rajasthan Royals,T Stubbs,KL Rahul,Sandeep Sharma,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,6
+1529281,2026,2026-04-26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",3,0.1,Lucknow Super Giants,Kolkata Knight Riders,N Pooran,AK Markram,SP Narine,0,0,0.0,0.0,0.0,0.0,0.0,bowled,N Pooran,,,IPL,0,1,0.1,,,,,male,club,0
+1529281,2026,2026-04-26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",3,0.2,Lucknow Super Giants,Kolkata Knight Riders,RR Pant,AK Markram,SP Narine,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+1529281,2026,2026-04-26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",3,0.3,Lucknow Super Giants,Kolkata Knight Riders,AK Markram,RR Pant,SP Narine,0,0,0.0,0.0,0.0,0.0,0.0,caught,AK Markram,,,IPL,0,3,0.3,,RK Singh,,,male,club,0
+1529281,2026,2026-04-26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",4,0.1,Kolkata Knight Riders,Lucknow Super Giants,RK Singh,R Powell,Prince Yadav,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,4
+392190,2009,2009-04-23,Newlands,3,0.1,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+392190,2009,2009-04-23,Newlands,3,0.2,Kolkata Knight Riders,Rajasthan Royals,BB McCullum,CH Gayle,Kamran Khan,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+392190,2009,2009-04-23,Newlands,3,0.3,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,0,1,1.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+392190,2009,2009-04-23,Newlands,3,0.4,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.3,,,,,male,club,4
+392190,2009,2009-04-23,Newlands,3,0.5,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.4,,,,,male,club,4
+392190,2009,2009-04-23,Newlands,3,0.6,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.5,,,,,male,club,4
+392190,2009,2009-04-23,Newlands,3,0.7,Kolkata Knight Riders,Rajasthan Royals,CH Gayle,BB McCullum,Kamran Khan,0,0,0.0,0.0,0.0,0.0,0.0,caught,CH Gayle,,,IPL,0,7,0.6,,RJ Quiney,,,male,club,0
+392190,2009,2009-04-23,Newlands,4,0.1,Rajasthan Royals,Kolkata Knight Riders,YK Pathan,AD Mascarenhas,BAW Mendis,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,6
+392190,2009,2009-04-23,Newlands,4,0.2,Rajasthan Royals,Kolkata Knight Riders,YK Pathan,AD Mascarenhas,BAW Mendis,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,2
+392190,2009,2009-04-23,Newlands,4,0.3,Rajasthan Royals,Kolkata Knight Riders,YK Pathan,AD Mascarenhas,BAW Mendis,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,6
+392190,2009,2009-04-23,Newlands,4,0.4,Rajasthan Royals,Kolkata Knight Riders,YK Pathan,AD Mascarenhas,BAW Mendis,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",3,0.1,Chennai Super Kings,Punjab Kings,JA Morkel,ML Hayden,J Theron,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",3,0.2,Chennai Super Kings,Punjab Kings,ML Hayden,JA Morkel,J Theron,0,0,0.0,0.0,0.0,0.0,0.0,bowled,ML Hayden,,,IPL,0,2,0.2,,,,,male,club,0
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",3,0.3,Chennai Super Kings,Punjab Kings,SK Raina,JA Morkel,J Theron,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,2
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",3,0.4,Chennai Super Kings,Punjab Kings,SK Raina,JA Morkel,J Theron,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,6
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",3,0.5,Chennai Super Kings,Punjab Kings,SK Raina,JA Morkel,J Theron,0,0,0.0,0.0,0.0,0.0,0.0,caught,SK Raina,,,IPL,0,5,0.5,,DPMD Jayawardene,,,male,club,0
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",4,0.1,Punjab Kings,Chennai Super Kings,DPMD Jayawardene,Yuvraj Singh,M Muralitharan,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,6
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",4,0.2,Punjab Kings,Chennai Super Kings,DPMD Jayawardene,Yuvraj Singh,M Muralitharan,0,0,0.0,0.0,0.0,0.0,0.0,caught,DPMD Jayawardene,,,IPL,0,2,0.2,,M Vijay,,,male,club,0
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",4,0.3,Punjab Kings,Chennai Super Kings,Yuvraj Singh,IK Pathan,M Muralitharan,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,0
+419121,2009/10,2010-03-21,"MA Chidambaram Stadium, Chepauk",4,0.4,Punjab Kings,Chennai Super Kings,Yuvraj Singh,IK Pathan,M Muralitharan,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.1,Sunrisers Hyderabad,Royal Challengers Bengaluru,NLTC Perera,CL White,R Vinay Kumar,1,1,0.0,1.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,2
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.2,Sunrisers Hyderabad,Royal Challengers Bengaluru,CL White,NLTC Perera,R Vinay Kumar,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.1,,,,,male,club,1
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.3,Sunrisers Hyderabad,Royal Challengers Bengaluru,NLTC Perera,CL White,R Vinay Kumar,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.2,,,,,male,club,1
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.4,Sunrisers Hyderabad,Royal Challengers Bengaluru,CL White,NLTC Perera,R Vinay Kumar,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.3,,,,,male,club,6
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.5,Sunrisers Hyderabad,Royal Challengers Bengaluru,CL White,NLTC Perera,R Vinay Kumar,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.4,,,,,male,club,2
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.6,Sunrisers Hyderabad,Royal Challengers Bengaluru,CL White,NLTC Perera,R Vinay Kumar,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.5,,,,,male,club,6
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",3,0.7,Sunrisers Hyderabad,Royal Challengers Bengaluru,CL White,NLTC Perera,R Vinay Kumar,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,7,0.6,,,,,male,club,2
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.1,Royal Challengers Bengaluru,Sunrisers Hyderabad,CH Gayle,V Kohli,DW Steyn,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,2
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.2,Royal Challengers Bengaluru,Sunrisers Hyderabad,CH Gayle,V Kohli,DW Steyn,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.3,Royal Challengers Bengaluru,Sunrisers Hyderabad,V Kohli,CH Gayle,DW Steyn,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,4
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.4,Royal Challengers Bengaluru,Sunrisers Hyderabad,V Kohli,CH Gayle,DW Steyn,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,1
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.5,Royal Challengers Bengaluru,Sunrisers Hyderabad,CH Gayle,V Kohli,DW Steyn,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,6
+598004,2013,2013-04-07,"Rajiv Gandhi International Stadium, Uppal",4,0.6,Royal Challengers Bengaluru,Sunrisers Hyderabad,CH Gayle,V Kohli,DW Steyn,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,1
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.1,Royal Challengers Bengaluru,Delhi Capitals,CH Gayle,AB de Villiers,UT Yadav,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.2,Royal Challengers Bengaluru,Delhi Capitals,AB de Villiers,CH Gayle,UT Yadav,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.3,Royal Challengers Bengaluru,Delhi Capitals,CH Gayle,AB de Villiers,UT Yadav,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.4,Royal Challengers Bengaluru,Delhi Capitals,AB de Villiers,CH Gayle,UT Yadav,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,0
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.5,Royal Challengers Bengaluru,Delhi Capitals,AB de Villiers,CH Gayle,UT Yadav,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,6
+598017,2013,2013-04-16,M Chinnaswamy Stadium,3,0.6,Royal Challengers Bengaluru,Delhi Capitals,AB de Villiers,CH Gayle,UT Yadav,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,6
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.1,Delhi Capitals,Royal Challengers Bengaluru,DA Warner,BJ Rohrer,R Rampaul,0,0,0.0,0.0,0.0,0.0,0.0,caught,DA Warner,,,IPL,0,1,0.1,,CH Gayle,,,male,club,0
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.2,Delhi Capitals,Royal Challengers Bengaluru,IK Pathan,BJ Rohrer,R Rampaul,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,4
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.3,Delhi Capitals,Royal Challengers Bengaluru,IK Pathan,BJ Rohrer,R Rampaul,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,0
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.4,Delhi Capitals,Royal Challengers Bengaluru,IK Pathan,BJ Rohrer,R Rampaul,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,6
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.5,Delhi Capitals,Royal Challengers Bengaluru,IK Pathan,BJ Rohrer,R Rampaul,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+598017,2013,2013-04-16,M Chinnaswamy Stadium,4,0.6,Delhi Capitals,Royal Challengers Bengaluru,BJ Rohrer,IK Pathan,R Rampaul,0,0,0.0,0.0,0.0,0.0,0.0,bowled,BJ Rohrer,,,IPL,0,6,0.6,,,,,male,club,0
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.1,Kolkata Knight Riders,Rajasthan Royals,SA Yadav,Shakib Al Hasan,JP Faulkner,0,1,0.0,0.0,0.0,1.0,0.0,run out,SA Yadav,,,IPL,0,1,0.1,,SV Samson,KK Nair,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.2,Kolkata Knight Riders,Rajasthan Royals,MK Pandey,Shakib Al Hasan,JP Faulkner,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.3,Kolkata Knight Riders,Rajasthan Royals,Shakib Al Hasan,MK Pandey,JP Faulkner,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.4,Kolkata Knight Riders,Rajasthan Royals,MK Pandey,Shakib Al Hasan,JP Faulkner,6,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,6
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.5,Kolkata Knight Riders,Rajasthan Royals,MK Pandey,Shakib Al Hasan,JP Faulkner,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,3,0.6,Kolkata Knight Riders,Rajasthan Royals,Shakib Al Hasan,MK Pandey,JP Faulkner,1,0,0.0,0.0,0.0,0.0,0.0,run out,Shakib Al Hasan,,,IPL,0,6,0.6,,SV Samson,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.1,Rajasthan Royals,Kolkata Knight Riders,SR Watson,SPD Smith,SP Narine,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,1,0.1,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.2,Rajasthan Royals,Kolkata Knight Riders,SPD Smith,SR Watson,SP Narine,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,2
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.3,Rajasthan Royals,Kolkata Knight Riders,SPD Smith,SR Watson,SP Narine,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.4,Rajasthan Royals,Kolkata Knight Riders,SR Watson,SPD Smith,SP Narine,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.4,,,,,male,club,4
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.5,Rajasthan Royals,Kolkata Knight Riders,SR Watson,SPD Smith,SP Narine,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.5,,,,,male,club,1
+729315,2014,2014-04-29,Sheikh Zayed Stadium,4,0.6,Rajasthan Royals,Kolkata Knight Riders,SPD Smith,SR Watson,SP Narine,2,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.6,,,,,male,club,2
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.1,Punjab Kings,Rajasthan Royals,DA Miller,SE Marsh,CH Morris,0,0,0.0,0.0,0.0,0.0,0.0,lbw,DA Miller,,,IPL,0,1,0.1,,,,,male,club,0
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.2,Punjab Kings,Rajasthan Royals,GJ Maxwell,SE Marsh,CH Morris,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,1
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.3,Punjab Kings,Rajasthan Royals,SE Marsh,GJ Maxwell,CH Morris,4,1,0.0,1.0,0.0,0.0,0.0,,,,,IPL,0,3,0.3,,,,,male,club,5
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.4,Punjab Kings,Rajasthan Royals,SE Marsh,GJ Maxwell,CH Morris,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,4,0.3,,,,,male,club,4
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.5,Punjab Kings,Rajasthan Royals,SE Marsh,GJ Maxwell,CH Morris,4,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,5,0.4,,,,,male,club,4
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.6,Punjab Kings,Rajasthan Royals,SE Marsh,GJ Maxwell,CH Morris,0,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,6,0.5,,,,,male,club,0
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",3,0.7,Punjab Kings,Rajasthan Royals,SE Marsh,GJ Maxwell,CH Morris,0,1,0.0,0.0,0.0,1.0,0.0,run out,SE Marsh,,,IPL,0,7,0.6,,,,,male,club,1
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",4,0.1,Rajasthan Royals,Punjab Kings,SR Watson,JP Faulkner,MG Johnson,0,0,0.0,0.0,0.0,0.0,0.0,bowled,SR Watson,,,IPL,0,1,0.1,,,,,male,club,0
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",4,0.2,Rajasthan Royals,Punjab Kings,SPD Smith,JP Faulkner,MG Johnson,4,1,0.0,1.0,0.0,0.0,0.0,,,,,IPL,0,2,0.2,,,,,male,club,5
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",4,0.3,Rajasthan Royals,Punjab Kings,SPD Smith,JP Faulkner,MG Johnson,1,0,0.0,0.0,0.0,0.0,0.0,,,,,IPL,0,3,0.2,,,,,male,club,1
+829741,2015,2015-04-21,"Sardar Patel Stadium, Motera",4,0.4,Rajasthan Royals,Punjab Kings,JP Faulkner,SPD Smith,MG Johnson,0,0,0.0,0.0,0.0,0.0,0.0,run out,JP Faulkner,,,IPL,0,4,0.3,,,,,male,club,0

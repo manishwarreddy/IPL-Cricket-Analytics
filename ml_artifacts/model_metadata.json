@@ -1,0 +1,50 @@
+{
+    "model_name": "Gradient Boosting Classifier",
+    "prediction_target": "team1_win",
+    "prediction_timing": "After toss, before match",
+    "categorical_features": [
+        "season",
+        "team1",
+        "team2",
+        "venue",
+        "toss_winner",
+        "toss_decision"
+    ],
+    "numerical_features": [
+        "team1_win_rate",
+        "team2_win_rate",
+        "team1_recent_form",
+        "team2_recent_form",
+        "h2h_team1_win_rate",
+        "team1_previous_matches",
+        "team2_previous_matches",
+        "h2h_previous_matches"
+    ],
+    "all_features": [
+        "season",
+        "team1",
+        "team2",
+        "venue",
+        "toss_winner",
+        "toss_decision",
+        "team1_win_rate",
+        "team2_win_rate",
+        "team1_recent_form",
+        "team2_recent_form",
+        "h2h_team1_win_rate",
+        "team1_previous_matches",
+        "team2_previous_matches",
+        "h2h_previous_matches"
+    ],
+    "training_matches": 974,
+    "testing_matches": 244,
+    "training_start": "2008-04-18",
+    "training_end": "2023-04-30",
+    "testing_start": "2023-05-01",
+    "testing_end": "2026-05-31",
+    "accuracy": 50.0,
+    "precision": 46.26,
+    "recall": 61.26,
+    "f1_score": 52.71,
+    "limitation": "Experimental model; not a reliable guaranteed match predictor."
+}
