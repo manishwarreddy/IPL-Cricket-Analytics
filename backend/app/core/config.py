@@ -62,4 +62,6 @@ _raw_origins = os.getenv(
     "CORS_ORIGINS",
     "http://localhost:5173,http://127.0.0.1:5173",
 )
-CORS_ORIGINS: list[str] = [o.strip() for o in _raw_origins.split(",") if o.strip()]
+CORS_ORIGINS: list[str] = [
+    o.strip().rstrip("/") for o in _raw_origins.split(",") if o.strip()
+]

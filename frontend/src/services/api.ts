@@ -21,7 +21,7 @@ import type {
   VenuesMetaResponse,
 } from '../types/venuesToss'
 
-const DEFAULT_PROD_API_BASE = 'https://ipl-cricket-analytics.onrender.com'
+const DEFAULT_PROD_API_BASE = 'https://ipl-cricket-analytics-1.onrender.com'
 
 function resolveApiBase(): string {
   const raw = String(import.meta.env.VITE_API_BASE_URL ?? '')
